@@ -12,7 +12,6 @@ function Testpage() {
   const [author, setAuthor] = useState("");
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
-  //const [currentTime, setCurrentTime] = useState(new Date());
 
   const handleSave = () => {
     if (author && title && description) {
@@ -26,7 +25,10 @@ function Testpage() {
       setAuthor("");
       setTitle("");
       setDescription("");
-      //setCurrentTime(new Date());
+    } else {
+      alert(
+        "You're supposed to click me after filling out all the input fields"
+      );
     }
   };
 
@@ -93,6 +95,7 @@ function Testpage() {
         <div className="column">
           <h2>Entries</h2>
           <div className="entries">
+            {entries.length === 0 ? <p>No entries yet</p> : null}
             {entries.map((entry, index) => (
               <div key={index}>
                 <h3>{entry.title}</h3>
