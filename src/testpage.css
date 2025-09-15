@@ -1,0 +1,23 @@
+.columns {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.column {
+  flex: 1;
+  background-color: #b8f3f5;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.entries {
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .columns {
+    flex-direction: column;
+  }
+}
